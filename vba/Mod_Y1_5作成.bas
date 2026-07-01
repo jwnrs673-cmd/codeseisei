@@ -1,66 +1,66 @@
-Attribute VB_Name = "Mod_Y1_5ä½œæˆ"
+Attribute VB_Name = "Mod_Y1_5ì¬"
 Option Explicit
 
 '====================================================================
-' å‰æœŸ/ä»ŠæœŸãã‚Œãã‚Œ5é€±åˆ†ã®CSVã‚’å–ã‚Šè¾¼ã¿ã€å‰æœŸY1ã€œY5ã‚·ãƒ¼ãƒˆã‚’ä½œæˆã™ã‚‹ã€‚
+' ‘OŠú/¡Šú‚»‚ê‚¼‚ê5T•ª‚ÌCSV‚ğæ‚è‚İA‘OŠúY1~Y5ƒV[ƒg‚ğì¬‚·‚éB
 '
-' æ—§ã‚³ãƒ¼ãƒ‰1(Y1_5ä½œæˆ)ã¯10é€±åˆ†ã®å‡¦ç†ã‚’1ã¤ã®ãƒ—ãƒ­ã‚·ãƒ¼ã‚¸ãƒ£ã«
-' ãã®ã¾ã¾10å›æ›¸ãä¸¦ã¹ã¦ã„ãŸãŸã‚ã€ã‚³ãƒ³ãƒ‘ã‚¤ãƒ«å¾Œã®ã‚µã‚¤ã‚ºãŒ
-' VBAã®1ãƒ—ãƒ­ã‚·ãƒ¼ã‚¸ãƒ£ã‚ãŸã‚Šã®ä¸Šé™(ç´„64KB)ã‚’è¶…ãˆã¦
-' ã€Œãƒ—ãƒ­ã‚·ãƒ¼ã‚¸ãƒ£ãŒå¤§ãã™ãã¾ã™ã€ã‚¨ãƒ©ãƒ¼ã«ãªã£ã¦ã„ãŸã€‚
+' ‹ŒƒR[ƒh1(Y1_5ì¬)‚Í10T•ª‚Ìˆ—‚ğ1‚Â‚ÌƒvƒƒV[ƒWƒƒ‚É
+' ‚»‚Ì‚Ü‚Ü10‰ñ‘‚«•À‚×‚Ä‚¢‚½‚½‚ßAƒRƒ“ƒpƒCƒ‹Œã‚ÌƒTƒCƒY‚ª
+' VBA‚Ì1ƒvƒƒV[ƒWƒƒ‚ ‚½‚è‚ÌãŒÀ(–ñ64KB)‚ğ’´‚¦‚Ä
+' uƒvƒƒV[ƒWƒƒ‚ª‘å‚«‚·‚¬‚Ü‚·vƒGƒ‰[‚É‚È‚Á‚Ä‚¢‚½B
 '
-' å‡¦ç†å†…å®¹è‡ªä½“ã¯å…¨é€±ã§å®Œå…¨ã«åŒä¸€(ã‚·ãƒ¼ãƒˆåã ã‘ãŒé•ã†)ãŸã‚ã€
-' å…±é€šå‡¦ç†ã‚’Y1_5_é€±æ¬¡å‡¦ç†ã«ã¾ã¨ã‚ã€10å›å‘¼ã³å‡ºã™å½¢ã«å¤‰æ›´ã—ãŸã€‚
-' å®Ÿè¡Œçµæœãƒ»ä½œæ¥­å†…å®¹ã¯å…ƒã®ã‚³ãƒ¼ãƒ‰ã¨å®Œå…¨ã«åŒã˜ã«ãªã‚‹ã€‚
+' ˆ—“à—e©‘Ì‚Í‘ST‚ÅŠ®‘S‚É“¯ˆê(ƒV[ƒg–¼‚¾‚¯‚ªˆá‚¤)‚½‚ßA
+' ‹¤’Êˆ—‚ğY1_5_TŸˆ—‚É‚Ü‚Æ‚ßA10‰ñŒÄ‚Ño‚·Œ`‚É•ÏX‚µ‚½B
+' ÀsŒ‹‰ÊEì‹Æ“à—e‚ÍŒ³‚ÌƒR[ƒh‚ÆŠ®‘S‚É“¯‚¶‚É‚È‚éB
 '====================================================================
 
-Sub Y1_5ä½œæˆ()
+Sub Y1_5ì¬()
 
     Application.DisplayAlerts = False
 
     Dim a
     a = ThisWorkbook.Path
 
-    'å‰æœŸ1ã€œ5é€±ç›® â†’ å‰æœŸY1ã€œY5
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "å‰æœŸ1é€±ç›®", "å‰æœŸY1")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "å‰æœŸ2é€±ç›®", "å‰æœŸY2")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "å‰æœŸ3é€±ç›®", "å‰æœŸY3")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "å‰æœŸ4é€±ç›®", "å‰æœŸY4")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "å‰æœŸ5é€±ç›®", "å‰æœŸY5")
+    '‘OŠú1~5T–Ú ¨ ‘OŠúY1~Y5
+    Call Y1_5_TŸˆ—(a, "‘OŠú1T–Ú", "‘OŠúY1")
+    Call Y1_5_TŸˆ—(a, "‘OŠú2T–Ú", "‘OŠúY2")
+    Call Y1_5_TŸˆ—(a, "‘OŠú3T–Ú", "‘OŠúY3")
+    Call Y1_5_TŸˆ—(a, "‘OŠú4T–Ú", "‘OŠúY4")
+    Call Y1_5_TŸˆ—(a, "‘OŠú5T–Ú", "‘OŠúY5")
 
-    'ä»ŠæœŸ1ã€œ5é€±ç›® â†’ ä»ŠæœŸY1ã€œY5ã‚’ä½œæˆå¾Œã€å¯¾å¿œã™ã‚‹å‰æœŸY1ã€œY5ã¸åˆç®—
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "ä»ŠæœŸ1é€±ç›®", "ä»ŠæœŸY1", "å‰æœŸY1")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "ä»ŠæœŸ2é€±ç›®", "ä»ŠæœŸY2", "å‰æœŸY2")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "ä»ŠæœŸ3é€±ç›®", "ä»ŠæœŸY3", "å‰æœŸY3")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "ä»ŠæœŸ4é€±ç›®", "ä»ŠæœŸY4", "å‰æœŸY4")
-    Call Y1_5_é€±æ¬¡å‡¦ç†(a, "ä»ŠæœŸ5é€±ç›®", "ä»ŠæœŸY5", "å‰æœŸY5")
+    '¡Šú1~5T–Ú ¨ ¡ŠúY1~Y5‚ğì¬ŒãA‘Î‰‚·‚é‘OŠúY1~Y5‚Ö‡Z
+    Call Y1_5_TŸˆ—(a, "¡Šú1T–Ú", "¡ŠúY1", "‘OŠúY1")
+    Call Y1_5_TŸˆ—(a, "¡Šú2T–Ú", "¡ŠúY2", "‘OŠúY2")
+    Call Y1_5_TŸˆ—(a, "¡Šú3T–Ú", "¡ŠúY3", "‘OŠúY3")
+    Call Y1_5_TŸˆ—(a, "¡Šú4T–Ú", "¡ŠúY4", "‘OŠúY4")
+    Call Y1_5_TŸˆ—(a, "¡Šú5T–Ú", "¡ŠúY5", "‘OŠúY5")
 
 End Sub
 
-Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚·ãƒ¼ãƒˆå As String, ByVal å‡ºåŠ›ã‚·ãƒ¼ãƒˆå As String, Optional ByVal ãƒãƒ¼ã‚¸å…ˆã‚·ãƒ¼ãƒˆå As String = "")
+Private Sub Y1_5_TŸˆ—(ByVal ƒtƒHƒ‹ƒ_ƒpƒX As String, ByVal ˆêƒV[ƒg–¼ As String, ByVal o—ÍƒV[ƒg–¼ As String, Optional ByVal ƒ}[ƒWæƒV[ƒg–¼ As String = "")
 
-    Workbooks.Open Filename:=ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ & "/" & ä¸€æ™‚ã‚·ãƒ¼ãƒˆå & ".csv"
+    Workbooks.Open Filename:=ƒtƒHƒ‹ƒ_ƒpƒX & "/" & ˆêƒV[ƒg–¼ & ".csv"
 
-    Sheets(ä¸€æ™‚ã‚·ãƒ¼ãƒˆå).Select
-    Sheets(ä¸€æ™‚ã‚·ãƒ¼ãƒˆå).Move Before:=Workbooks("Y1-5ä½œæˆãƒ•ã‚¡ã‚¤ãƒ«.xlsm").Sheets(1)
+    Sheets(ˆêƒV[ƒg–¼).Select
+    Sheets(ˆêƒV[ƒg–¼).Move Before:=Workbooks("Y1-5ì¬ƒtƒ@ƒCƒ‹.xlsm").Sheets(1)
 
-'*****ç¢ºèª
+'*****Šm”F
 
-    Range("A1") = "å¯¾è±¡æœŸé–“"
-    Range("B1") = "åº—èˆ—ã‚³ãƒ¼ãƒ‰"
-    Range("C1") = "åº—èˆ—åç§°"
-    Range("D1") = "Kç•ªï¼šKç•ªåç§°"
-    Range("E1") = "ç”¨é€”ã‚°ãƒ«ãƒ¼ãƒ—ã‚³ãƒ¼ãƒ‰ï¼šç”¨é€”ã‚°ãƒ«ãƒ¼ãƒ—åç§°"
-    Range("F1") = "ç”¨é€”ä¸­åˆ†é¡ã‚³ãƒ¼ãƒ‰ï¼šç”¨é€”ä¸­åˆ†é¡åç§°"
-    Range("G1") = "ç”¨é€”ã‚³ãƒ¼ãƒ‰ï¼šç”¨é€”åç§°"
-    Range("H1") = "æ¶ˆåŒ–æ•°"
-    Range("I1") = "å£²ä¸Šé‡‘é¡"
-    Range("J1") = "å£²ä¾¡"
-    Range("K1") = "åŸä¾¡ï¼šé€å“ä¾¡"
-    Range("L1") = "åŸä¾¡ï¼šãƒã‚¹ã‚¿é€å“ä¾¡"
-    Range("M1") = "å·®ç›Šé‡‘é¡"
+    Range("A1") = "‘ÎÛŠúŠÔ"
+    Range("B1") = "“X•ÜƒR[ƒh"
+    Range("C1") = "“X•Ü–¼Ì"
+    Range("D1") = "K”ÔFK”Ô–¼Ì"
+    Range("E1") = "—p“rƒOƒ‹[ƒvƒR[ƒhF—p“rƒOƒ‹[ƒv–¼Ì"
+    Range("F1") = "—p“r’†•ª—ŞƒR[ƒhF—p“r’†•ª—Ş–¼Ì"
+    Range("G1") = "—p“rƒR[ƒhF—p“r–¼Ì"
+    Range("H1") = "Á‰»”"
+    Range("I1") = "”„ã‹àŠz"
+    Range("J1") = "”„‰¿"
+    Range("K1") = "Œ´‰¿F‘—•i‰¿"
+    Range("L1") = "Œ´‰¿Fƒ}ƒXƒ^‘—•i‰¿"
+    Range("M1") = "·‰v‹àŠz"
 
-'*****ç¢ºèª
+'*****Šm”F
 
     Columns("A:A").Select
     Selection.Replace What:="/", Replacement:="", LookAt:=xlPart, _
@@ -75,9 +75,9 @@ Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚
     Selection.Insert Shift:=xlToRight
     Range("D1").Select
     Application.CutCopyMode = False
-    ActiveCell.FormulaR1C1 = "Kç•ª"
+    ActiveCell.FormulaR1C1 = "K”Ô"
     Range("D2").Select
-    ActiveCell.FormulaR1C1 = "=MID(RC[1],1,FIND(""ï¼š"",RC[1])-1)*1"
+    ActiveCell.FormulaR1C1 = "=MID(RC[1],1,FIND(""F"",RC[1])-1)*1"
     Range("D2").Select
     Selection.Copy
     Range(Selection, Selection.End(xlDown)).Select
@@ -96,11 +96,11 @@ Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚
     Selection.Insert Shift:=xlToRight
     Range("O1").Select
     Application.CutCopyMode = False
-    ActiveCell.FormulaR1C1 = "é€±"
-    ActiveCell.Characters(1, 1).PhoneticCharacters = "ã‚·ãƒ¥ã‚¦"
+    ActiveCell.FormulaR1C1 = "T"
+    ActiveCell.Characters(1, 1).PhoneticCharacters = "ƒVƒ…ƒE"
     Range("P1").Select
-    ActiveCell.FormulaR1C1 = "å¹´"
-    ActiveCell.Characters(1, 1).PhoneticCharacters = "ãƒãƒ³"
+    ActiveCell.FormulaR1C1 = "”N"
+    ActiveCell.Characters(1, 1).PhoneticCharacters = "ƒlƒ“"
     Range("P2").Select
     ActiveCell.FormulaR1C1 = "=LEFT(RC[-15],4)*1"
     Range("O2").Select
@@ -148,48 +148,48 @@ Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚
     Selection.PasteSpecial Paste:=xlPasteValues, Operation:=xlNone, SkipBlanks _
         :=False, Transpose:=False
 
-'å…ƒãƒ‡ãƒ¼ã‚¿ã®æŒ‡å®š
-    Dim å…ƒãƒ‡ãƒ¼ã‚¿ As Range
-    Set å…ƒãƒ‡ãƒ¼ã‚¿ = Sheets(ä¸€æ™‚ã‚·ãƒ¼ãƒˆå).Range("A1").CurrentRegion
+'Œ³ƒf[ƒ^‚Ìw’è
+    Dim Œ³ƒf[ƒ^ As Range
+    Set Œ³ƒf[ƒ^ = Sheets(ˆêƒV[ƒg–¼).Range("A1").CurrentRegion
 
-    'ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ«ã‚’ä½œã‚‹å ´æ‰€ã‚’æŒ‡å®š
-    Dim ãƒ”ãƒœãƒƒãƒˆä½œã‚‹ã‚·ãƒ¼ãƒˆ As Worksheet
-    Set ãƒ”ãƒœãƒƒãƒˆä½œã‚‹ã‚·ãƒ¼ãƒˆ = Sheets.Add
+    'ƒsƒ{ƒbƒgƒe[ƒuƒ‹‚ğì‚éêŠ‚ğw’è
+    Dim ƒsƒ{ƒbƒgì‚éƒV[ƒg As Worksheet
+    Set ƒsƒ{ƒbƒgì‚éƒV[ƒg = Sheets.Add
 
-    'ãƒ”ãƒœãƒƒãƒˆã‚­ãƒ£ãƒƒã‚·ãƒ¥ã‚’ä½œæˆã™ã‚‹
-    Dim ãƒ”ãƒœãƒƒãƒˆã‚­ãƒ£ãƒƒã‚·ãƒ¥ As PivotCache
-    Set ãƒ”ãƒœãƒƒãƒˆã‚­ãƒ£ãƒƒã‚·ãƒ¥ = ActiveWorkbook.PivotCaches.Create(SourceType:=xlDatabase, SourceData:=å…ƒãƒ‡ãƒ¼ã‚¿)
+    'ƒsƒ{ƒbƒgƒLƒƒƒbƒVƒ…‚ğì¬‚·‚é
+    Dim ƒsƒ{ƒbƒgƒLƒƒƒbƒVƒ… As PivotCache
+    Set ƒsƒ{ƒbƒgƒLƒƒƒbƒVƒ… = ActiveWorkbook.PivotCaches.Create(SourceType:=xlDatabase, SourceData:=Œ³ƒf[ƒ^)
 
-    'ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ«ã‚’ä½œæˆã™ã‚‹
-    Dim ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ« As PivotTable
-    Set ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ« = ãƒ”ãƒœãƒƒãƒˆã‚­ãƒ£ãƒƒã‚·ãƒ¥.CreatePivotTable(ãƒ”ãƒœãƒƒãƒˆä½œã‚‹ã‚·ãƒ¼ãƒˆ.Range("A4"))
+    'ƒsƒ{ƒbƒgƒe[ƒuƒ‹‚ğì¬‚·‚é
+    Dim ƒsƒ{ƒbƒgƒe[ƒuƒ‹ As PivotTable
+    Set ƒsƒ{ƒbƒgƒe[ƒuƒ‹ = ƒsƒ{ƒbƒgƒLƒƒƒbƒVƒ….CreatePivotTable(ƒsƒ{ƒbƒgì‚éƒV[ƒg.Range("A4"))
 
-    'ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ«ã®ãƒ•ã‚£ãƒ¼ãƒ«ãƒ‰ã«ã‚»ãƒƒãƒˆã™ã‚‹
-    With ãƒ”ãƒœãƒƒãƒˆãƒ†ãƒ¼ãƒ–ãƒ«
+    'ƒsƒ{ƒbƒgƒe[ƒuƒ‹‚ÌƒtƒB[ƒ‹ƒh‚ÉƒZƒbƒg‚·‚é
+    With ƒsƒ{ƒbƒgƒe[ƒuƒ‹
 
-        .PivotFields("é€±").Orientation = xlRowField
-        .PivotFields("å¹´").Orientation = xlRowField
-        .PivotFields("ç”¨é€”ä¸­åˆ†é¡ã‚³ãƒ¼ãƒ‰ï¼šç”¨é€”ä¸­åˆ†é¡åç§°").Orientation = xlRowField
-        .PivotFields("Kç•ª").Orientation = xlRowField
-        .PivotFields("åº—èˆ—ã‚³ãƒ¼ãƒ‰").Orientation = xlRowField
-        .PivotFields("å£²ä¸Šé‡‘é¡").Orientation = xlDataField
-        .PivotFields("å·®ç›Šé‡‘é¡").Orientation = xlDataField
+        .PivotFields("T").Orientation = xlRowField
+        .PivotFields("”N").Orientation = xlRowField
+        .PivotFields("—p“r’†•ª—ŞƒR[ƒhF—p“r’†•ª—Ş–¼Ì").Orientation = xlRowField
+        .PivotFields("K”Ô").Orientation = xlRowField
+        .PivotFields("“X•ÜƒR[ƒh").Orientation = xlRowField
+        .PivotFields("”„ã‹àŠz").Orientation = xlDataField
+        .PivotFields("·‰v‹àŠz").Orientation = xlDataField
 
     End With
 
 
-    'å¾“æ¥ã®ãƒ”ãƒœãƒƒãƒˆãƒ¬ã‚¤ã‚¢ã‚¦ãƒˆã«ã™ã‚‹
+    ']—ˆ‚Ìƒsƒ{ƒbƒgƒŒƒCƒAƒEƒg‚É‚·‚é
 
 
     Dim pvt As PivotTable
     Set pvt = ActiveSheet.PivotTables(1)
     With pvt
-        .InGridDropZones = True 'ã‚°ãƒªãƒƒãƒ‰å†…ã§ãƒ•ã‚£ãƒ¼ãƒ«ãƒ‰ã®ãƒ‰ãƒ©ãƒƒã‚°ã‚’å¯èƒ½ã«ã™ã‚‹ãƒ—ãƒ­ãƒ‘ãƒ†ã‚£
-        .RowAxisLayout xlTabularRow  'è¡¨å½¢å¼ã«ã™ã‚‹ãƒ¡ã‚½ãƒƒãƒ‰
+        .InGridDropZones = True 'ƒOƒŠƒbƒh“à‚ÅƒtƒB[ƒ‹ƒh‚Ìƒhƒ‰ƒbƒO‚ğ‰Â”\‚É‚·‚éƒvƒƒpƒeƒB
+        .RowAxisLayout xlTabularRow  '•\Œ`®‚É‚·‚éƒƒ\ƒbƒh
     End With
 
 
-    'å°è¨ˆã‚’å‰Šé™¤ã™ã‚‹
+    '¬Œv‚ğíœ‚·‚é
 
 
     Dim pivfld As PivotField
@@ -205,7 +205,7 @@ Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚
     Selection.PasteSpecial Paste:=xlPasteValues, Operation:=xlNone, SkipBlanks _
         :=False, Transpose:=False
 
-    ActiveSheet.Name = å‡ºåŠ›ã‚·ãƒ¼ãƒˆå
+    ActiveSheet.Name = o—ÍƒV[ƒg–¼
 
     Columns("A:D").Select
     Application.CutCopyMode = False
@@ -246,21 +246,21 @@ Private Sub Y1_5_é€±æ¬¡å‡¦ç†(ByVal ãƒ•ã‚©ãƒ«ãƒ€ãƒ‘ã‚¹ As String, ByVal ä¸€æ™‚ã‚
     Selection.Delete Shift:=xlToLeft
     Range("A1").Select
 
-    Sheets(ä¸€æ™‚ã‚·ãƒ¼ãƒˆå).Select
+    Sheets(ˆêƒV[ƒg–¼).Select
     ActiveWindow.SelectedSheets.Delete
 
-    If ãƒãƒ¼ã‚¸å…ˆã‚·ãƒ¼ãƒˆå <> "" Then
+    If ƒ}[ƒWæƒV[ƒg–¼ <> "" Then
 
-    'å‡ºåŠ›ã‚·ãƒ¼ãƒˆåã«æŒ¿å…¥æ‰‹é †(ä»ŠæœŸåˆ†ã‚’å¯¾å¿œã™ã‚‹å‰æœŸYã‚·ãƒ¼ãƒˆã¸åˆç®—)
+    'o—ÍƒV[ƒg–¼‚É‘}“üè‡(¡Šú•ª‚ğ‘Î‰‚·‚é‘OŠúYƒV[ƒg‚Ö‡Z)
 
-        Sheets(å‡ºåŠ›ã‚·ãƒ¼ãƒˆå).Select
+        Sheets(o—ÍƒV[ƒg–¼).Select
         Rows("6:6").Select
         Range(Selection, Selection.End(xlDown)).Select
         Selection.Copy
-        Sheets(ãƒãƒ¼ã‚¸å…ˆã‚·ãƒ¼ãƒˆå).Select
+        Sheets(ƒ}[ƒWæƒV[ƒg–¼).Select
         Rows("6:6").Select
         Selection.Insert Shift:=xlDown
-        Sheets(å‡ºåŠ›ã‚·ãƒ¼ãƒˆå).Select
+        Sheets(o—ÍƒV[ƒg–¼).Select
         Application.CutCopyMode = False
         ActiveWindow.SelectedSheets.Delete
 
