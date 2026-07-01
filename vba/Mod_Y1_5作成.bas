@@ -65,7 +65,7 @@ Private Sub Y1_5_週次処理(ByVal フォルダパス As String, ByVal 一時シート名 As St
     Columns("A:A").Select
     Selection.Replace What:="/", Replacement:="", LookAt:=xlPart, _
     SearchOrder:=xlByRows, MatchCase:=False, SearchFormat:=False, _
-    ReplaceFormat:=False, FormulaVersion:=xlReplaceFormula2
+    ReplaceFormat:=False
 
 '*********
 
